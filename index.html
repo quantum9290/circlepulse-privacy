@@ -32,7 +32,7 @@
     <header>
       <div>
         <h1>CirclePulse</h1>
-        <div class="subtitle" id="updated-text">Privacy Policy &bull; Effective date: December 22, 2026</div>
+        <div class="subtitle" id="updated-text">Privacy Policy &bull; Effective date: December 25, 2026</div>
       </div>
       <div class="lang-switch" role="group" aria-label="Language">
         <button class="lang-btn active" id="btn-en" type="button" onclick="setLang('en')">English</button>
@@ -50,14 +50,15 @@
 
       <div class="card" id="on_device-en">
         <h2>2. What is processed on your device</h2>
-        <p>The app opens only the file you choose and stores the results in its own database on your phone. We have no server and cannot see this data.</p>
+        <p>The app opens only the file you choose. After reading it, the app asks whether to keep the results: if you choose Keep, they are stored in its own database on your phone; if not, they are only shown and are gone when the app closes. The file itself is never kept. We have no server and cannot see this data.</p>
         <ul>
           <li>People in your archive: usernames, display names, profile links and dates from your follower, following and friend lists, and from other lists in the archive such as follow requests, recently unfollowed, blocked, restricted and close friends.</li>
           <li>Results: the differences between your archives, your whitelist and the accounts you marked as cleaned.</li>
           <li>Your activity, as counts only: how many posts, replies, likes and saves fall into each 15-minute slot, and how many likes and replies you gave to each account. The text, links and titles of posts are read during the import but not stored. The messages and media folders are not opened.</li>
-          <li>Your profile name: if the archive contains your own username or name, the app reads it to suggest it during setup. It is saved only if you confirm it. Other profile details, such as your birthday or bio, are not used or stored.</li>
+          <li>Your profile name: if the archive contains your own username or name, the app reads it to suggest it during setup and to tell your accounts apart. It is saved only if you choose to keep the results. Other profile details, such as your birthday or bio, are not used or stored.</li>
           <li>App settings and technical records: language, theme, your ad permission choice and its time, when you last viewed the changes, when an ad last loaded, and update reminders.</li>
           <li>Share card: the Year in Review image is created on your phone and is added to your gallery (Pictures/CirclePulse) only when you tap Save to Gallery. It shows another account’s name only if you choose to add it.</li>
+          <li>Backup file: created only when you tap Create backup, and saved where you choose. It contains your accounts, uploads, changes, whitelists and cleaned records. It is not encrypted: anyone who gets the file can read it. The app does not send it anywhere, but if you choose a cloud folder, that provider receives it.</li>
         </ul>
       </div>
 
@@ -114,9 +115,11 @@
 
       <div class="card" id="retention-en">
         <h2>7. How long data is kept and how to delete it</h2>
-        <p>Data on your phone stays until you delete it; there is no automatic expiry. The temporary copy of the file you import is deleted after the import.</p>
+        <p>Data you keep on your phone stays until you delete it; there is no automatic expiry. The temporary copy of the file you import is deleted after the import.</p>
         <ul>
+          <li>In Settings you can delete a single upload or a single account with everything that belongs to it; other accounts are not affected.</li>
           <li>Settings → Reset All Local Data deletes all profiles, archives, history, whitelists and cleaned records. Language, theme, your ad permission choice and technical records remain; to delete them too, clear the app’s storage in Android settings or uninstall the app.</li>
+          <li>Uninstalling the app deletes its data. Backup files you created stay where you saved them until you delete them.</li>
           <li>Images you saved to the gallery stay there after a reset or uninstall until you delete them. Your photo backup and apps with access to your photos can see them.</li>
           <li>Data collected by Google is kept for the periods set by Google: <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/retention</a></li>
           <li>If you write to us, we receive your e-mail address and your message. We keep them only as long as needed to answer you and to meet legal obligations.</li>
@@ -140,7 +143,7 @@
 
       <div class="card" id="security-en">
         <h2>10. Security</h2>
-        <p>The app’s data is kept in its private storage area, which Android separates from other apps. Android cloud backup is turned off for this data, and screenshots of the app are blocked. The app’s connections are encrypted (HTTPS/TLS), and Google states the same for its advertising software. No method is completely secure; keep your phone locked and up to date.</p>
+        <p>The app’s data is kept in its private storage area, which Android separates from other apps. Android cloud backup and the automatic transfer to a new phone are turned off for this data, and screenshots of the app are blocked. The app’s connections are encrypted (HTTPS/TLS), and Google states the same for its advertising software. No method is completely secure; keep your phone locked and up to date.</p>
       </div>
 
       <div class="card" id="changes-en">
@@ -165,14 +168,15 @@
 
       <div class="card" id="on_device-tr">
         <h2>2. Cihazınızda işlenenler</h2>
-        <p>Uygulama yalnızca sizin seçtiğiniz dosyayı açar ve sonuçları telefonunuzdaki kendi veritabanında saklar. Sunucumuz yoktur ve bu verileri göremeyiz.</p>
+        <p>Uygulama yalnızca sizin seçtiğiniz dosyayı açar. Dosyayı okuduktan sonra sonuçların saklanıp saklanmayacağını sorar: Sakla’yı seçerseniz sonuçlar telefonunuzdaki kendi veritabanında tutulur; seçmezseniz yalnızca gösterilir ve uygulama kapanınca silinir. Dosyanın kendisi hiçbir zaman saklanmaz. Sunucumuz yoktur ve bu verileri göremeyiz.</p>
         <ul>
           <li>Arşivinizdeki kişiler: takipçi, takip ve arkadaş listelerindeki ve arşivdeki takip istekleri, son bırakılanlar, engellenenler, kısıtlananlar, yakın arkadaşlar gibi diğer listelerdeki kullanıcı adları, görünen adlar, profil bağlantıları ve tarihler.</li>
           <li>Sonuçlar: arşivleriniz arasındaki farklar, güvenli listeniz ve temizlendi olarak işaretlediğiniz hesaplar.</li>
           <li>Aktiviteniz, yalnızca sayı olarak: her 15 dakikalık dilime düşen gönderi, yanıt, beğeni ve kaydetme sayısı ile her hesaba verdiğiniz beğeni ve yanıt sayısı. Gönderilerin metni, bağlantısı ve başlığı içe aktarma sırasında okunur ama saklanmaz. Mesaj ve medya klasörleri açılmaz.</li>
-          <li>Profil adınız: arşivde kendi kullanıcı adınız veya adınız varsa uygulama bunu kurulumda önermek için okur. Yalnızca siz onaylarsanız kaydedilir. Doğum tarihi veya biyografi gibi diğer profil bilgileri kullanılmaz ve saklanmaz.</li>
+          <li>Profil adınız: arşivde kendi kullanıcı adınız veya adınız varsa uygulama bunu kurulumda önermek ve hesaplarınızı ayırt etmek için okur. Yalnızca sonuçları saklamayı seçerseniz kaydedilir. Doğum tarihi veya biyografi gibi diğer profil bilgileri kullanılmaz ve saklanmaz.</li>
           <li>Uygulama ayarları ve teknik kayıtlar: dil, tema, reklam izni tercihiniz ve zamanı, değişiklikleri en son ne zaman gördüğünüz, bir reklamın en son ne zaman yüklendiği ve güncelleme hatırlatmaları.</li>
           <li>Paylaşım kartı: Yıllık Özet görseli telefonunuzda oluşturulur ve yalnızca Galeriye Kaydet düğmesine dokunduğunuzda galerinize (Pictures/CirclePulse) eklenir. Başka bir hesabın adı ancak siz eklemeyi seçerseniz görünür.</li>
+          <li>Yedek dosyası: yalnızca Yedek al düğmesine dokunduğunuzda oluşturulur ve seçtiğiniz yere kaydedilir. Hesaplarınızı, yüklemelerinizi, hareketleri, güvenli listelerinizi ve temizlik kayıtlarınızı içerir. Şifrelenmez: dosyayı alan herkes okuyabilir. Uygulama dosyayı hiçbir yere göndermez; ancak bir bulut klasörü seçerseniz dosya o hizmete ulaşır.</li>
         </ul>
       </div>
 
@@ -229,9 +233,11 @@
 
       <div class="card" id="retention-tr">
         <h2>7. Verilerin saklanması ve silinmesi</h2>
-        <p>Telefonunuzdaki veriler siz silene kadar kalır; kendiliğinden silinme süresi yoktur. İçe aktardığınız dosyanın geçici kopyası içe aktarmadan sonra silinir.</p>
+        <p>Telefonunuzda sakladığınız veriler siz silene kadar kalır; kendiliğinden silinme süresi yoktur. İçe aktardığınız dosyanın geçici kopyası içe aktarmadan sonra silinir.</p>
         <ul>
+          <li>Ayarlar’dan tek bir yüklemeyi veya tek bir hesabı, ona ait her şeyle birlikte silebilirsiniz; diğer hesaplar etkilenmez.</li>
           <li>Ayarlar → Tüm Yerel Verileri Sıfırla; bütün profilleri, arşivleri, geçmişi, güvenli listeleri ve temizlik kayıtlarını siler. Dil, tema, reklam izni tercihiniz ve teknik kayıtlar kalır; onları da silmek için Android ayarlarından uygulamanın depolama alanını temizleyin veya uygulamayı kaldırın.</li>
+          <li>Uygulamayı kaldırırsanız verileri de silinir. Oluşturduğunuz yedek dosyaları, siz silene kadar kaydettiğiniz yerde kalır.</li>
           <li>Galeriye kaydettiğiniz görseller, uygulamayı sıfırlasanız veya kaldırsanız da siz silene kadar galeride kalır. Fotoğraf yedeklemeniz ve fotoğraflarınıza erişimi olan uygulamalar bunları görebilir.</li>
           <li>Google’ın topladığı veriler Google’ın belirlediği süreler boyunca saklanır: <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/retention</a></li>
           <li>Bize yazarsanız e-posta adresiniz ve mesajınız bize ulaşır. Bunları yalnızca size yanıt vermek ve yasal yükümlülükler için gereken süre boyunca saklarız.</li>
@@ -255,7 +261,7 @@
 
       <div class="card" id="security-tr">
         <h2>10. Güvenlik</h2>
-        <p>Uygulama verileri, Android’in diğer uygulamalardan ayırdığı özel depolama alanında tutulur. Bu veriler için Android bulut yedeklemesi kapalıdır ve uygulamanın ekran görüntüsü alınamaz. Uygulamanın bağlantıları şifrelidir (HTTPS/TLS); Google da reklam yazılımı için aynısını belirtir. Hiçbir yöntem tamamen güvenli değildir; telefonunuzu kilitli ve güncel tutun.</p>
+        <p>Uygulama verileri, Android’in diğer uygulamalardan ayırdığı özel depolama alanında tutulur. Bu veriler için Android bulut yedeklemesi ve yeni telefona otomatik aktarım kapalıdır ve uygulamanın ekran görüntüsü alınamaz. Uygulamanın bağlantıları şifrelidir (HTTPS/TLS); Google da reklam yazılımı için aynısını belirtir. Hiçbir yöntem tamamen güvenli değildir; telefonunuzu kilitli ve güncel tutun.</p>
       </div>
 
       <div class="card" id="changes-tr">
@@ -274,7 +280,7 @@
   </div>
 
   <script>
-    var TITLES = { en: "Privacy Policy • Effective date: December 22, 2026", tr: "Gizlilik Politikası • Yürürlük tarihi: 22 Aralık 2026" };
+    var TITLES = { en: "Privacy Policy • Effective date: December 25, 2026", tr: "Gizlilik Politikası • Yürürlük tarihi: 25 Aralık 2026" };
     function setLang(lang) {
       var isTr = lang === 'tr';
       document.getElementById('content-en').classList.toggle('hidden', isTr);
